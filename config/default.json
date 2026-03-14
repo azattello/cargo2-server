@@ -1,0 +1,7 @@
+{
+    "serverPort" : 3001,
+    "dbUrl": "mongodb+srv://azatabdykalli_db_user:Kneesud3Mgxd4qsa@cargo-2.a4uo6ft.mongodb.net/?appName=cargo-2",
+    "secretKey" : "mern-secret-key",
+    "vapidPublicKey": "BJtBjK8np_BeUhsJubD6JLvmmGSDGPWlbOC_wqrY6Y7Qnsv4NorYvAAdV3-so5slfk1aru_j9MehVv3ggqmAm90",
+    "vapidPrivateKey": "JsnAVVjnQj7k0CE-fRK3LuAC_T_CPrF68Xt7-8GuZWs"
+}
